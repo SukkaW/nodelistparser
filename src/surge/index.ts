@@ -324,7 +324,7 @@ export function encode(config: SupportedConfig): string {
       return stringJoin([
         `${config.name} = vmess, ${config.server}, ${config.port}`,
         `username=${config.username}`,
-        `tls=${config.tls}`,
+        config.tls != null && `tls=${config.tls}`,
         `vmess-aead=${config.vmessAead}`,
         config.ws && 'ws=true',
         // undefined means auto, but surge requires this field to be omitted when using auto

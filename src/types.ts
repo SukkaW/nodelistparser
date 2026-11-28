@@ -118,7 +118,7 @@ export interface VmessConfig extends SharedConfigBase, TlsSharedConfig {
   type: 'vmess',
   /** uuid */
   username: string,
-  tls: boolean,
+  tls?: boolean,
   /** encrypt-method: chacha20-ietf-poly1305, aes-128-gcm */
   encryptMethod?: string | undefined,
   vmessAead: boolean | undefined,
